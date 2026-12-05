@@ -44,7 +44,7 @@ importers:
     devDependencies:
       '@antfu/eslint-config':
         specifier: ^2.21.1
-        version: 2.21.1(@vue/compiler-sfc@3.4.27)(eslint-plugin-format@0.1.2(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0)))(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0))(typescript@5.4.5)(vitest@4.1.11(@types/node@20.14.2)(jsdom@24.1.0)(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.31.1)(yaml@2.4.5)))
+        version: 2.21.1(@vue/compiler-sfc@3.4.27)(eslint-plugin-format@0.1.2(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0)))(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0))(typescript@5.4.5)(vitest@4.1.11(@types/node@20.14.2)(jsdom@24.1.0)(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.51.3)(yaml@2.4.5)))
       '@ffflorian/jszip-cli':
         specifier: ^3.6.3
         version: 3.6.3(typescript@5.4.5)
@@ -77,7 +77,7 @@ importers:
         version: 0.61.0
       '@vitejs/plugin-vue':
         specifier: ^5.0.5
-        version: 5.0.5(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.31.1)(yaml@2.4.5))(vue@3.4.27(typescript@5.4.5))
+        version: 5.0.5(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.51.3)(yaml@2.4.5))(vue@3.4.27(typescript@5.4.5))
       '@vueuse/core':
         specifier: ^10.11.0
         version: 10.11.0(vue@3.4.27(typescript@5.4.5))
@@ -136,8 +136,8 @@ importers:
         specifier: ^2.11.1
         version: 2.11.1
       terser:
-        specifier: ^5.31.1
-        version: 5.31.1
+        specifier: ^5.51.3
+        version: 5.51.3
       tsup:
         specifier: ^8.1.0
         version: 8.1.0(postcss@8.5.15)(typescript@5.4.5)
@@ -146,16 +146,16 @@ importers:
         version: 5.4.5
       unocss:
         specifier: 0.59.4
-        version: 0.59.4(postcss@8.5.15)(rollup@4.62.0)(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.31.1)(yaml@2.4.5))
+        version: 0.59.4(postcss@8.5.15)(rollup@4.62.0)(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.51.3)(yaml@2.4.5))
       unplugin-auto-import:
         specifier: ^0.17.6
         version: 0.17.6(@vueuse/core@10.11.0(vue@3.4.27(typescript@5.4.5)))(rollup@4.62.0)
       vite:
         specifier: ^6.4.3
-        version: 6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.31.1)(yaml@2.4.5)
+        version: 6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.51.3)(yaml@2.4.5)
       vitest:
         specifier: ^4.1.11
-        version: 4.1.11(@types/node@20.14.2)(jsdom@24.1.0)(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.31.1)(yaml@2.4.5))
+        version: 4.1.11(@types/node@20.14.2)(jsdom@24.1.0)(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.51.3)(yaml@2.4.5))
       vue:
         specifier: ^3.4.27
         version: 3.4.27(typescript@5.4.5)
@@ -173,7 +173,7 @@ importers:
         version: 0.12.0
       wxt:
         specifier: ^0.18.6
-        version: 0.18.6(@types/node@20.14.2)(rollup@4.62.0)(sass@1.77.5)(terser@5.31.1)
+        version: 0.18.6(@types/node@20.14.2)(rollup@4.62.0)(sass@1.77.5)(terser@5.51.3)
 
 packages:
 
@@ -1182,20 +1182,23 @@ packages:
     resolution: {integrity: sha512-O8jcjabXaleOG9DQ0+ARXWZBTfnP4WNAqzuiJK7ll44AmxGKv/J2M4TPjxjY3znBCfvBXFzucm1twdyFybFqEA==}
     engines: {node: '>=12'}
 
+  '@jridgewell/gen-mapping@0.3.13':
+    resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
+
   '@jridgewell/gen-mapping@0.3.5':
     resolution: {integrity: sha512-IzL8ZoEDIBRWEzlCcRhOaCupYyN5gdIK+Q6fbFdPDg6HqX6jpkItn7DFIpW9LQzXG6Df9sA7+OKnq0qlz/GaQg==}
     engines: {node: '>=6.0.0'}
 
-  '@jridgewell/resolve-uri@3.1.1':
-    resolution: {integrity: sha512-dSYZh7HhCDtCKm4QakX0xFpsRDqjjtZf/kjI/v3T3Nwt5r8/qz/M19F9ySyOqU94SXBmeG9ttTul+YnR4LOxFA==}
+  '@jridgewell/resolve-uri@3.1.3':
+    resolution: {integrity: sha512-lhTtjtoEArWBjismtfS761S9Hlyn+nIZqOZVYoZ1Xn82PMNMVnk+jj/NhC4fAXGTs7ydONcJiR5vyQBTMDu27g==}
     engines: {node: '>=6.0.0'}
 
   '@jridgewell/set-array@1.2.1':
     resolution: {integrity: sha512-R8gLRTZeyp03ymzP/6Lil/28tGeGEzhx1q2k703KGWRAI1VdvPIXdG70VJc2pAMw3NA6JKL5hhFu1sJX0Mnn/A==}
     engines: {node: '>=6.0.0'}
 
-  '@jridgewell/source-map@0.3.5':
-    resolution: {integrity: sha512-UTYAUj/wviwdsMfzoSJspJxbkH5o1snzwX0//0ENX1u/55kkZZkcTZP6u9bwKGkv+dkk9at4m1Cpt0uY80kcpQ==}
+  '@jridgewell/source-map@0.3.11':
+    resolution: {integrity: sha512-ZMp1V8ZFcPG5dIWnQLr3NSI1MiCU7UETdS/A0G8V/XWHvJv3ZsFqutJn1Y5RPmAPX6F3BiE397OqveU/9NCuIA==}
 
   '@jridgewell/sourcemap-codec@1.4.15':
     resolution: {integrity: sha512-eF2rxCRulEKXHTRiDrDy6erMYWqNw4LPdQ8UQA4huuxaQsVeRPFl2oM8oDGxMFhJUWZf9McpLtJasDDZb/Bpeg==}
@@ -1203,8 +1206,8 @@ packages:
   '@jridgewell/sourcemap-codec@1.6.0':
     resolution: {integrity: sha512-T7jf+5zgsZHwNJ4lvQ7/aezbyk0nNX+zJVWpmHA7VYsEx7a7qr5Rg5IbtJFqkgze5Y2sruq1RUY8Q837Od7iFw==}
 
-  '@jridgewell/trace-mapping@0.3.25':
-    resolution: {integrity: sha512-vNk6aEwybGtawWmy/PzwnGDOjCkLWSD2wqvjGGAgOAwCGWySYXfYoxt00IJkTF+8Lb57DwOb3Aa0o9CApepiYQ==}
+  '@jridgewell/trace-mapping@0.3.31':
+    resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
   '@jsdevtools/ez-spawn@3.0.4':
     resolution: {integrity: sha512-f5DRIOZf7wxogefH03RjMPMdBF7ADTWUMoOs9kaJo06EfwF+aFhMZMDZxHg/Xe12hptN9xoZjGso2fdjapBRIA==}
@@ -1955,13 +1958,8 @@ packages:
     peerDependencies:
       acorn: ^6.0.0 || ^7.0.0 || ^8.0.0
 
-  acorn@8.11.3:
-    resolution: {integrity: sha512-Y9rRfJG5jcKOE0CLisYbojUjIrIEE7AGMzA/Sm4BslANhbS+cDMpgBdcPT91oJ7OuJ9hYJBx59RjbhxVnrF8Xg==}
-    engines: {node: '>=0.4.0'}
-    hasBin: true
-
-  acorn@8.15.0:
-    resolution: {integrity: sha512-NZyJarBfL7nWwIq+FDL6Zp/yHEhePMNnnJ0y3qfieCrmNvYct8uvtiV41UvlSe6apAfk0fY1FbWx+NwfmpvtTg==}
+  acorn@8.19.0:
+    resolution: {integrity: sha512-oJlA3XiRm7Cyk6qFD2Jn8ak9B7jSy0qy00ADO3+8dpT0LSjFihQYv4C02LFCSYJV3Q37xYwwRy5m+IpIiUzqWw==}
     engines: {node: '>=0.4.0'}
     hasBin: true
 
@@ -5625,9 +5623,9 @@ packages:
     resolution: {integrity: sha512-UjgapumWlbMhkBgzT7Ykc5YXUT46F0iKu8SGXq0bcwP5dz/h0Plj6enJqjz1Zbq2l5WaqYnrVbwWOWMyF3F47g==}
     engines: {node: '>=0.10.0'}
 
-  source-map@0.7.4:
-    resolution: {integrity: sha512-l3BikUxvPOcn5E74dZiq5BGsTb5yEwhaTSzccU6t4sDOH8NWJCstKO5QT2CvtFoK6F0saL7p9xHAqHOlCPJygA==}
-    engines: {node: '>= 8'}
+  source-map@0.7.6:
+    resolution: {integrity: sha512-i5uvt8C3ikiWeNZSVZNWcfZPItFQOsYTUAOkcUPGd8DqDy1uOUikjt5dG+uRlwyvR108Fb9DOd4GvXfT0N2/uQ==}
+    engines: {node: '>= 12'}
 
   source-map@0.8.0-beta.0:
     resolution: {integrity: sha512-2ymg6oRBpebeZi9UUNsgQ89bhx01TcTkmNTGnNO88imTmbSgy4nfujrgVEFKWpMTEGA11EDkTt7mqObTPdigIA==}
@@ -5826,8 +5824,8 @@ packages:
     engines: {node: '>=10'}
     deprecated: Old versions of tar are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
-  terser@5.31.1:
-    resolution: {integrity: sha512-37upzU1+viGvuFtBo9NPufCb9dwM0+l9hMxYyWfBA+fbwrPqNJAhbZ6W47bBFnZHKHTUBnMvi87434qq+qnxOg==}
+  terser@5.51.3:
+    resolution: {integrity: sha512-j5jPZZ6Sz0Eg2unusKhdRzUhUlHXJ3Bw2AkIXyJ6AqajWwihUlZOdJS+KSnZzmtVk6mFGdm3hHg0+M2sgyEz5Q==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -6595,17 +6593,17 @@ snapshots:
     dependencies:
       open: 8.4.2
       picomatch: 2.3.2
-      source-map: 0.7.4
+      source-map: 0.7.6
       yargs: 17.7.2
     optionalDependencies:
       rollup: 4.62.0
 
   '@ampproject/remapping@2.3.0':
     dependencies:
-      '@jridgewell/gen-mapping': 0.3.5
-      '@jridgewell/trace-mapping': 0.3.25
+      '@jridgewell/gen-mapping': 0.3.13
+      '@jridgewell/trace-mapping': 0.3.31
 
-  '@antfu/eslint-config@2.21.1(@vue/compiler-sfc@3.4.27)(eslint-plugin-format@0.1.2(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0)))(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0))(typescript@5.4.5)(vitest@4.1.11(@types/node@20.14.2)(jsdom@24.1.0)(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.31.1)(yaml@2.4.5)))':
+  '@antfu/eslint-config@2.21.1(@vue/compiler-sfc@3.4.27)(eslint-plugin-format@0.1.2(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0)))(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0))(typescript@5.4.5)(vitest@4.1.11(@types/node@20.14.2)(jsdom@24.1.0)(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.51.3)(yaml@2.4.5)))':
     dependencies:
       '@antfu/install-pkg': 0.3.3
       '@clack/prompts': 0.7.0
@@ -6630,7 +6628,7 @@ snapshots:
       eslint-plugin-toml: 0.11.0(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0))
       eslint-plugin-unicorn: 53.0.0(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0))
       eslint-plugin-unused-imports: 3.2.0(@typescript-eslint/eslint-plugin@7.13.0(@typescript-eslint/parser@7.13.0(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0))(typescript@5.4.5))(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0))(typescript@5.4.5))(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0))
-      eslint-plugin-vitest: 0.5.4(@typescript-eslint/eslint-plugin@7.13.0(@typescript-eslint/parser@7.13.0(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0))(typescript@5.4.5))(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0))(typescript@5.4.5))(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0))(typescript@5.4.5)(vitest@4.1.11(@types/node@20.14.2)(jsdom@24.1.0)(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.31.1)(yaml@2.4.5)))
+      eslint-plugin-vitest: 0.5.4(@typescript-eslint/eslint-plugin@7.13.0(@typescript-eslint/parser@7.13.0(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0))(typescript@5.4.5))(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0))(typescript@5.4.5))(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0))(typescript@5.4.5)(vitest@4.1.11(@types/node@20.14.2)(jsdom@24.1.0)(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.51.3)(yaml@2.4.5)))
       eslint-plugin-vue: 9.26.0(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0))
       eslint-plugin-yml: 1.14.0(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0))
       eslint-processor-vue-blocks: 0.1.2(@vue/compiler-sfc@3.4.27)(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0))
@@ -6693,8 +6691,8 @@ snapshots:
   '@babel/generator@7.24.4':
     dependencies:
       '@babel/types': 7.24.0
-      '@jridgewell/gen-mapping': 0.3.5
-      '@jridgewell/trace-mapping': 0.3.25
+      '@jridgewell/gen-mapping': 0.3.13
+      '@jridgewell/trace-mapping': 0.3.31
       jsesc: 2.5.2
 
   '@babel/helper-annotate-as-pure@7.22.5':
@@ -7360,7 +7358,7 @@ snapshots:
     dependencies:
       '@intlify/message-compiler': 9.13.1
       '@intlify/shared': 9.13.1
-      acorn: 8.11.3
+      acorn: 8.19.0
       escodegen: 2.1.0
       estree-walker: 2.0.2
       jsonc-eslint-parser: 2.4.0
@@ -7418,28 +7416,33 @@ snapshots:
       wrap-ansi: 8.1.0
       wrap-ansi-cjs: wrap-ansi@7.0.0
 
+  '@jridgewell/gen-mapping@0.3.13':
+    dependencies:
+      '@jridgewell/sourcemap-codec': 1.6.0
+      '@jridgewell/trace-mapping': 0.3.31
+
   '@jridgewell/gen-mapping@0.3.5':
     dependencies:
       '@jridgewell/set-array': 1.2.1
       '@jridgewell/sourcemap-codec': 1.6.0
-      '@jridgewell/trace-mapping': 0.3.25
+      '@jridgewell/trace-mapping': 0.3.31
 
-  '@jridgewell/resolve-uri@3.1.1': {}
+  '@jridgewell/resolve-uri@3.1.3': {}
 
   '@jridgewell/set-array@1.2.1': {}
 
-  '@jridgewell/source-map@0.3.5':
+  '@jridgewell/source-map@0.3.11':
     dependencies:
-      '@jridgewell/gen-mapping': 0.3.5
-      '@jridgewell/trace-mapping': 0.3.25
+      '@jridgewell/gen-mapping': 0.3.13
+      '@jridgewell/trace-mapping': 0.3.31
 
   '@jridgewell/sourcemap-codec@1.4.15': {}
 
   '@jridgewell/sourcemap-codec@1.6.0': {}
 
-  '@jridgewell/trace-mapping@0.3.25':
+  '@jridgewell/trace-mapping@0.3.31':
     dependencies:
-      '@jridgewell/resolve-uri': 3.1.1
+      '@jridgewell/resolve-uri': 3.1.3
       '@jridgewell/sourcemap-codec': 1.6.0
 
   '@jsdevtools/ez-spawn@3.0.4':
@@ -7742,7 +7745,7 @@ snapshots:
   '@stylistic/eslint-plugin-js@2.1.0(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0))':
     dependencies:
       '@types/eslint': 8.56.10
-      acorn: 8.15.0
+      acorn: 8.19.0
       eslint: 9.26.0(hono@4.11.7)(jiti@1.21.0)
       eslint-visitor-keys: 4.2.1
       espree: 10.4.0
@@ -7941,13 +7944,13 @@ snapshots:
 
   '@ungap/structured-clone@1.2.0': {}
 
-  '@unocss/astro@0.59.4(rollup@4.62.0)(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.31.1)(yaml@2.4.5))':
+  '@unocss/astro@0.59.4(rollup@4.62.0)(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.51.3)(yaml@2.4.5))':
     dependencies:
       '@unocss/core': 0.59.4
       '@unocss/reset': 0.59.4
-      '@unocss/vite': 0.59.4(rollup@4.62.0)(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.31.1)(yaml@2.4.5))
+      '@unocss/vite': 0.59.4(rollup@4.62.0)(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.51.3)(yaml@2.4.5))
     optionalDependencies:
-      vite: 6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.31.1)(yaml@2.4.5)
+      vite: 6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.51.3)(yaml@2.4.5)
     transitivePeerDependencies:
       - rollup
 
@@ -8084,7 +8087,7 @@ snapshots:
     dependencies:
       '@unocss/core': 0.59.4
 
-  '@unocss/vite@0.59.4(rollup@4.62.0)(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.31.1)(yaml@2.4.5))':
+  '@unocss/vite@0.59.4(rollup@4.62.0)(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.51.3)(yaml@2.4.5))':
     dependencies:
       '@ampproject/remapping': 2.3.0
       '@rollup/pluginutils': 5.1.0(rollup@4.62.0)
@@ -8096,13 +8099,13 @@ snapshots:
       chokidar: 3.6.0
       fast-glob: 3.3.2
       magic-string: 0.30.21
-      vite: 6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.31.1)(yaml@2.4.5)
+      vite: 6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.51.3)(yaml@2.4.5)
     transitivePeerDependencies:
       - rollup
 
-  '@vitejs/plugin-vue@5.0.5(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.31.1)(yaml@2.4.5))(vue@3.4.27(typescript@5.4.5))':
+  '@vitejs/plugin-vue@5.0.5(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.51.3)(yaml@2.4.5))(vue@3.4.27(typescript@5.4.5))':
     dependencies:
-      vite: 6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.31.1)(yaml@2.4.5)
+      vite: 6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.51.3)(yaml@2.4.5)
       vue: 3.4.27(typescript@5.4.5)
 
   '@vitest/expect@4.1.11':
@@ -8114,13 +8117,13 @@ snapshots:
       chai: 6.2.2
       tinyrainbow: 3.1.1
 
-  '@vitest/mocker@4.1.11(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.31.1)(yaml@2.4.5))':
+  '@vitest/mocker@4.1.11(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.51.3)(yaml@2.4.5))':
     dependencies:
       '@vitest/spy': 4.1.11
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
-      vite: 6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.31.1)(yaml@2.4.5)
+      vite: 6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.51.3)(yaml@2.4.5)
 
   '@vitest/pretty-format@4.1.11':
     dependencies:
@@ -8267,13 +8270,11 @@ snapshots:
       mime-types: 3.0.2
       negotiator: 1.0.0
 
-  acorn-jsx@5.3.2(acorn@8.15.0):
+  acorn-jsx@5.3.2(acorn@8.19.0):
     dependencies:
-      acorn: 8.15.0
+      acorn: 8.19.0
 
-  acorn@8.11.3: {}
-
-  acorn@8.15.0: {}
+  acorn@8.19.0: {}
 
   addons-linter@6.29.0(express@5.2.1)(node-fetch@3.3.2):
     dependencies:
@@ -9703,13 +9704,13 @@ snapshots:
     optionalDependencies:
       '@typescript-eslint/eslint-plugin': 7.13.0(@typescript-eslint/parser@7.13.0(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0))(typescript@5.4.5))(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0))(typescript@5.4.5)
 
-  eslint-plugin-vitest@0.5.4(@typescript-eslint/eslint-plugin@7.13.0(@typescript-eslint/parser@7.13.0(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0))(typescript@5.4.5))(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0))(typescript@5.4.5))(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0))(typescript@5.4.5)(vitest@4.1.11(@types/node@20.14.2)(jsdom@24.1.0)(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.31.1)(yaml@2.4.5))):
+  eslint-plugin-vitest@0.5.4(@typescript-eslint/eslint-plugin@7.13.0(@typescript-eslint/parser@7.13.0(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0))(typescript@5.4.5))(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0))(typescript@5.4.5))(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0))(typescript@5.4.5)(vitest@4.1.11(@types/node@20.14.2)(jsdom@24.1.0)(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.51.3)(yaml@2.4.5))):
     dependencies:
       '@typescript-eslint/utils': 7.13.0(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0))(typescript@5.4.5)
       eslint: 9.26.0(hono@4.11.7)(jiti@1.21.0)
     optionalDependencies:
       '@typescript-eslint/eslint-plugin': 7.13.0(@typescript-eslint/parser@7.13.0(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0))(typescript@5.4.5))(eslint@9.26.0(hono@4.11.7)(jiti@1.21.0))(typescript@5.4.5)
-      vitest: 4.1.11(@types/node@20.14.2)(jsdom@24.1.0)(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.31.1)(yaml@2.4.5))
+      vitest: 4.1.11(@types/node@20.14.2)(jsdom@24.1.0)(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.51.3)(yaml@2.4.5))
     transitivePeerDependencies:
       - supports-color
       - typescript
@@ -9857,20 +9858,20 @@ snapshots:
 
   espree@10.0.1:
     dependencies:
-      acorn: 8.15.0
-      acorn-jsx: 5.3.2(acorn@8.15.0)
+      acorn: 8.19.0
+      acorn-jsx: 5.3.2(acorn@8.19.0)
       eslint-visitor-keys: 4.2.1
 
   espree@10.4.0:
     dependencies:
-      acorn: 8.15.0
-      acorn-jsx: 5.3.2(acorn@8.15.0)
+      acorn: 8.19.0
+      acorn-jsx: 5.3.2(acorn@8.19.0)
       eslint-visitor-keys: 4.2.1
 
   espree@9.6.1:
     dependencies:
-      acorn: 8.15.0
-      acorn-jsx: 5.3.2(acorn@8.15.0)
+      acorn: 8.19.0
+      acorn-jsx: 5.3.2(acorn@8.19.0)
       eslint-visitor-keys: 3.4.3
 
   esprima@4.0.1: {}
@@ -10897,7 +10898,7 @@ snapshots:
 
   jsonc-eslint-parser@2.4.0:
     dependencies:
-      acorn: 8.11.3
+      acorn: 8.19.0
       eslint-visitor-keys: 3.4.3
       espree: 9.6.1
       semver: 7.6.2
@@ -11263,14 +11264,14 @@ snapshots:
 
   mlly@1.6.1:
     dependencies:
-      acorn: 8.15.0
+      acorn: 8.19.0
       pathe: 1.1.2
       pkg-types: 1.0.3
       ufo: 1.5.3
 
   mlly@1.7.4:
     dependencies:
-      acorn: 8.15.0
+      acorn: 8.19.0
       pathe: 2.0.3
       pkg-types: 1.3.1
       ufo: 1.5.4
@@ -12461,7 +12462,7 @@ snapshots:
 
   source-map@0.6.1: {}
 
-  source-map@0.7.4: {}
+  source-map@0.7.6: {}
 
   source-map@0.8.0-beta.0:
     dependencies:
@@ -12615,7 +12616,7 @@ snapshots:
 
   strip-literal@1.3.0:
     dependencies:
-      acorn: 8.15.0
+      acorn: 8.19.0
 
   sucrase@3.35.0:
     dependencies:
@@ -12669,10 +12670,10 @@ snapshots:
       mkdirp: 1.0.4
       yallist: 4.0.0
 
-  terser@5.31.1:
+  terser@5.51.3:
     dependencies:
-      '@jridgewell/source-map': 0.3.5
-      acorn: 8.11.3
+      '@jridgewell/source-map': 0.3.11
+      acorn: 8.19.0
       commander: 2.20.3
       source-map-support: 0.5.21
 
@@ -12894,7 +12895,7 @@ snapshots:
   unimport@3.7.1(rollup@4.62.0):
     dependencies:
       '@rollup/pluginutils': 5.1.0(rollup@4.62.0)
-      acorn: 8.11.3
+      acorn: 8.19.0
       escape-string-regexp: 5.0.0
       estree-walker: 3.0.3
       fast-glob: 3.3.2
@@ -12925,9 +12926,9 @@ snapshots:
 
   universalify@2.0.1: {}
 
-  unocss@0.59.4(postcss@8.5.15)(rollup@4.62.0)(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.31.1)(yaml@2.4.5)):
+  unocss@0.59.4(postcss@8.5.15)(rollup@4.62.0)(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.51.3)(yaml@2.4.5)):
     dependencies:
-      '@unocss/astro': 0.59.4(rollup@4.62.0)(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.31.1)(yaml@2.4.5))
+      '@unocss/astro': 0.59.4(rollup@4.62.0)(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.51.3)(yaml@2.4.5))
       '@unocss/cli': 0.59.4(rollup@4.62.0)
       '@unocss/core': 0.59.4
       '@unocss/extractor-arbitrary-variants': 0.59.4
@@ -12946,9 +12947,9 @@ snapshots:
       '@unocss/transformer-compile-class': 0.59.4
       '@unocss/transformer-directives': 0.59.4
       '@unocss/transformer-variant-group': 0.59.4
-      '@unocss/vite': 0.59.4(rollup@4.62.0)(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.31.1)(yaml@2.4.5))
+      '@unocss/vite': 0.59.4(rollup@4.62.0)(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.51.3)(yaml@2.4.5))
     optionalDependencies:
-      vite: 6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.31.1)(yaml@2.4.5)
+      vite: 6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.51.3)(yaml@2.4.5)
     transitivePeerDependencies:
       - postcss
       - rollup
@@ -12973,7 +12974,7 @@ snapshots:
 
   unplugin@1.10.1:
     dependencies:
-      acorn: 8.11.3
+      acorn: 8.19.0
       chokidar: 3.6.0
       webpack-sources: 3.2.3
       webpack-virtual-modules: 0.6.1
@@ -13042,7 +13043,7 @@ snapshots:
 
   vary@1.1.2: {}
 
-  vite@5.4.21(@types/node@20.14.2)(sass@1.77.5)(terser@5.31.1):
+  vite@5.4.21(@types/node@20.14.2)(sass@1.77.5)(terser@5.51.3):
     dependencies:
       esbuild: 0.21.5
       postcss: 8.5.15
@@ -13051,9 +13052,9 @@ snapshots:
       '@types/node': 20.14.2
       fsevents: 2.3.3
       sass: 1.77.5
-      terser: 5.31.1
+      terser: 5.51.3
 
-  vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.31.1)(yaml@2.4.5):
+  vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.51.3)(yaml@2.4.5):
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.4)
@@ -13066,13 +13067,13 @@ snapshots:
       fsevents: 2.3.3
       jiti: 1.21.0
       sass: 1.77.5
-      terser: 5.31.1
+      terser: 5.51.3
       yaml: 2.4.5
 
-  vitest@4.1.11(@types/node@20.14.2)(jsdom@24.1.0)(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.31.1)(yaml@2.4.5)):
+  vitest@4.1.11(@types/node@20.14.2)(jsdom@24.1.0)(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.51.3)(yaml@2.4.5)):
     dependencies:
       '@vitest/expect': 4.1.11
-      '@vitest/mocker': 4.1.11(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.31.1)(yaml@2.4.5))
+      '@vitest/mocker': 4.1.11(vite@6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.51.3)(yaml@2.4.5))
       '@vitest/pretty-format': 4.1.11
       '@vitest/runner': 4.1.11
       '@vitest/snapshot': 4.1.11
@@ -13089,7 +13090,7 @@ snapshots:
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
       tinyrainbow: 3.1.1
-      vite: 6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.31.1)(yaml@2.4.5)
+      vite: 6.4.3(@types/node@20.14.2)(jiti@1.21.0)(sass@1.77.5)(terser@5.51.3)(yaml@2.4.5)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@types/node': 20.14.2
@@ -13375,7 +13376,7 @@ snapshots:
 
   ws@8.17.0: {}
 
-  wxt@0.18.6(@types/node@20.14.2)(rollup@4.62.0)(sass@1.77.5)(terser@5.31.1):
+  wxt@0.18.6(@types/node@20.14.2)(rollup@4.62.0)(sass@1.77.5)(terser@5.51.3):
     dependencies:
       '@aklinker1/rollup-plugin-visualizer': 5.12.0(rollup@4.62.0)
       '@types/webextension-polyfill': 0.10.7
@@ -13412,7 +13413,7 @@ snapshots:
       prompts: 2.4.2
       publish-browser-extension: 2.1.3
       unimport: 3.7.1(rollup@4.62.0)
-      vite: 5.4.21(@types/node@20.14.2)(sass@1.77.5)(terser@5.31.1)
+      vite: 5.4.21(@types/node@20.14.2)(sass@1.77.5)(terser@5.51.3)
       web-ext-run: 0.2.0
       webextension-polyfill: 0.10.0
     transitivePeerDependencies:
