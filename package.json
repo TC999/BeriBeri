@@ -88,7 +88,7 @@
     "rimraf": "^5.0.7",
     "sass": "^1.77.5",
     "simple-git-hooks": "^2.11.1",
-    "terser": "^5.31.1",
+    "terser": "^5.51.3",
     "tsup": "^8.1.0",
     "typescript": "^5.4.5",
     "unocss": "0.59.4",
